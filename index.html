@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>羊了个羊 · 复刻版</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="title">🐑 羊了个羊 <span class="tag">复刻版</span></div>
+      <div class="level-info">
+        <span id="levelName">第一关</span>
+        <span class="divider">·</span>
+        <span id="levelHint">热身局</span>
+      </div>
+    </header>
+
+    <section class="board-wrapper" id="boardWrapper">
+      <div class="board" id="board"></div>
+    </section>
+
+    <section class="slot" id="slot" aria-label="槽位"></section>
+
+    <section class="props">
+      <button class="prop-btn" id="shuffleBtn" type="button">
+        <span class="prop-icon">🔀</span>
+        <span class="prop-name">洗牌</span>
+        <span class="prop-count" id="shuffleCount">2</span>
+      </button>
+      <button class="prop-btn" id="undoBtn" type="button">
+        <span class="prop-icon">↩️</span>
+        <span class="prop-name">撤销</span>
+        <span class="prop-count" id="undoCount">3</span>
+      </button>
+      <button class="prop-btn" id="removeBtn" type="button">
+        <span class="prop-icon">⬆️</span>
+        <span class="prop-name">移出</span>
+        <span class="prop-count" id="removeCount">1</span>
+      </button>
+    </section>
+
+    <div class="overlay" id="overlay">
+      <div class="dialog">
+        <div class="dialog-emoji" id="dialogEmoji">🐑</div>
+        <h2 id="dialogTitle">第一关</h2>
+        <p id="dialogText">点击未被遮挡的卡牌放入槽位，三张相同自动消除</p>
+        <button id="dialogBtn" class="primary-btn" type="button">开始游戏</button>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
